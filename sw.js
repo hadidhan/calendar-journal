@@ -1,6 +1,6 @@
 // Calendar Journal service worker: makes the app installable and lets it open offline.
 // Pages are fetched fresh when online (so updates arrive), and served from cache when offline.
-const CACHE = 'cj-v1';
+const CACHE = 'cj-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', e => {
